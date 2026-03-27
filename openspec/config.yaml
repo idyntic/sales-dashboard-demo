@@ -1,0 +1,24 @@
+schema: spec-driven
+
+context: |
+  Project: Sales Dashboard Demo
+  Tech stack: React, TypeScript, Vite, Tailwind CSS
+  API mocking: MSW v2 (Mock Service Worker)
+  Charts: Recharts
+  Tables: TanStack Table
+  Server state: TanStack Query (React Query)
+  Routing: React Router v6
+  Linting: ESLint + Prettier
+  Git: Conventional Commits, feature branches
+
+  Domain: B2B sales analytics dashboard for sales managers
+  Purpose: Professional portfolio/demo project for a new company
+  Data: Mock data via MSW, structured for easy swap to real backend
+
+rules:
+  proposal:
+    - Keep proposals under 500 words
+    - Always include a "Non-goals" section
+  tasks:
+    - Break tasks into chunks of max 2 hours
+    - Each task should be independently testable
